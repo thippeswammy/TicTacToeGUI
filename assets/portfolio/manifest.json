@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "repo": "TicTacToeGUI",
+  "updatedAt": "2026-12-11T18:21:11Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "tic_tac_toe_ai_gameplay.mp4",
+      "poster": "tic_tac_toe_ai_gameplay.poster.webp",
+      "title": "Tic-Tac-Toe GUI with AI \u2014 Complete Match",
+      "width": 1280,
+      "height": 720,
+      "duration": 38.51,
+      "hasAudio": true
+    }
+  ]
+}
